@@ -1,5 +1,3 @@
-<img src="https://raw.githubusercontent.com/ataleforyou/picture-book-mcp/main/assets/logo.png" alt="" width="80" height="80">
-
 # Personalised children's books, and tools for making your own
 
 [A Tale for You](https://www.ataleforyou.com) makes personalised children's books with your child's name and your child as the main character, drawn from a photo. You see the cover before you pay, and read the book as an eBook or have it printed as an A4 hardback. Words and pictures are made with AI.
